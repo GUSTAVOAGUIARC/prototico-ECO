@@ -1,0 +1,101 @@
+id,fonte,texto,setor_real,setor_previsto,confianca,revisar_humano
+EM-001,E-mail,"Pedi para me ligarem e nunca ligaram. Por favor, ajudem.",Atendimento,Atendimento,0.4707308707014853,False
+EM-002,E-mail,"O chat me mandou de um atendente para outro sem resolver nada. Por favor, ajudem.",Atendimento,Atendimento,0.4904286902767095,False
+EM-003,E-mail,"Meu dinheiro ainda não voltou depois do cancelamento, quando vai cair?. Isso é inaceitável.",Financeiro,Financeiro,0.30607234095803143,False
+EM-004,E-mail,Poderiam colocar tema escuro e opção de assistir sem internet,Produto / Tecnologia,Produto / Tecnologia,0.30694065585231106,False
+EM-005,E-mail,O app trava toda hora quando abro as aulas,Produto / Tecnologia,Produto / Tecnologia,0.5205695852964656,False
+EM-006,E-mail,O chat me mandou de um atendente para outro sem resolver nada. Aguardo retorno.,Atendimento,Atendimento,0.4313510245529042,False
+EM-007,E-mail,"Chegou um e-mail estranho pedindo dados da minha conta. Por favor, ajudem.",Segurança / Fraude,Segurança / Fraude,0.46469712263224777,False
+EM-008,E-mail,Ao pagar com pix a página dá erro e a compra não finaliza. Isso é inaceitável.,Produto / Tecnologia,Produto / Tecnologia,0.48865424867514107,False
+EM-009,E-mail,"Paguei e o vendedor sumiu, não recebi o material nem resposta",Operações / Produtores,Operações / Produtores,0.2391767336949086,True
+EM-010,E-mail,Pedi o estorno e a plataforma não devolveu o pagamento. Aguardo retorno.,Financeiro,Financeiro,0.27273702104757136,True
+EM-011,E-mail,"Preciso da nota fiscal para declarar, não recebi por e-mail. Por favor, ajudem.",Financeiro,Financeiro,0.3373676676149973,False
+EM-012,E-mail,"Ninguém do suporte me respondeu até agora, já faz dias",Atendimento,Atendimento,0.46893851371154327,False
+EM-013,E-mail,O conteúdo que comprei não está mais disponível. Estou muito insatisfeito.,Operações / Produtores,Operações / Produtores,0.5154484940750725,False
+EM-014,E-mail,"O anúncio parece golpe, o produto prometido não existe. Já é a segunda vez.",Segurança / Fraude,Segurança / Fraude,0.43745281943239933,False
+EM-015,E-mail,"O produtor ignora meus pedidos sobre o produto. Por favor, ajudem.",Operações / Produtores,Operações / Produtores,0.38316314174531657,False
+EM-016,E-mail,"Paguei um valor e na fatura veio outro, isso está errado. Isso é inaceitável.",Financeiro,Financeiro,0.3640892147678228,False
+EM-017,E-mail,O app trava toda hora quando abro as aulas,Produto / Tecnologia,Produto / Tecnologia,0.5205695852964656,False
+EM-018,E-mail,"Paguei um valor e na fatura veio outro, isso está errado",Financeiro,Financeiro,0.43016471033215486,False
+EM-019,E-mail,"Paguei um valor e na fatura veio outro, isso está errado. Estou muito insatisfeito.",Financeiro,Financeiro,0.3813493445745009,False
+EM-020,E-mail,"Meu dinheiro ainda não voltou depois do cancelamento, quando vai cair?. Isso é inaceitável.",Financeiro,Financeiro,0.30607234095803143,False
+EM-021,E-mail,O conteúdo que comprei não está mais disponível. Estou muito insatisfeito.,Operações / Produtores,Operações / Produtores,0.5154484940750725,False
+EM-022,E-mail,Tento entrar na conta e dá erro mesmo com a senha certa,Produto / Tecnologia,Produto / Tecnologia,0.4247007557080528,False
+EM-023,E-mail,O suporte é lento e responde sempre a mesma coisa,Atendimento,Atendimento,0.2972196654954233,True
+EM-024,E-mail,"Veio cobrança repetida no meu cartão, preciso do valor de volta. Estou muito insatisfeito.",Financeiro,Financeiro,0.5566454883368004,False
+EM-025,E-mail,"O chat me mandou de um atendente para outro sem resolver nada. Por favor, ajudem.",Atendimento,Atendimento,0.4904286902767095,False
+EM-026,E-mail,O criador do curso trocou as regras de envio sem comunicar os compradores. Estou muito insatisfeito.,Operações / Produtores,Operações / Produtores,0.2491260959750031,True
+EM-027,E-mail,Pedi o estorno e a plataforma não devolveu o pagamento. Já é a segunda vez.,Financeiro,Financeiro,0.23080417419602672,True
+EM-028,E-mail,Tento entrar na conta e dá erro mesmo com a senha certa. Já é a segunda vez.,Produto / Tecnologia,Produto / Tecnologia,0.38357829184171716,False
+EM-029,E-mail,"Paguei e o vendedor sumiu, não recebi o material nem resposta. Aguardo retorno.",Operações / Produtores,Operações / Produtores,0.23617115410940348,True
+EM-030,E-mail,"Paguei um valor e na fatura veio outro, isso está errado",Financeiro,Financeiro,0.43016471033215486,False
+EM-031,E-mail,"Pedi o estorno e a plataforma não devolveu o pagamento. Por favor, ajudem.",Financeiro,Atendimento,0.24886595584724105,True
+EM-032,E-mail,"Paguei e o vendedor sumiu, não recebi o material nem resposta. Por favor, ajudem.",Operações / Produtores,Atendimento,0.30553316750858295,False
+EM-033,E-mail,O criador do curso trocou as regras de envio sem comunicar os compradores. Isso é inaceitável.,Operações / Produtores,Operações / Produtores,0.28525693047902184,True
+EM-034,E-mail,"Meu dinheiro ainda não voltou depois do cancelamento, quando vai cair?. Por favor, ajudem.",Financeiro,Financeiro,0.2744651257674451,True
+EM-035,E-mail,Minha encomenda está atrasada e o rastreio parou no mesmo lugar. Isso é inaceitável.,Operações / Produtores,Financeiro,0.2620684432516967,True
+EM-036,E-mail,Mudaram meu e-mail cadastrado e não fui eu,Segurança / Fraude,Segurança / Fraude,0.25452193309563115,True
+EM-037,E-mail,O conteúdo que comprei não está mais disponível. Estou muito insatisfeito.,Operações / Produtores,Operações / Produtores,0.5154484940750725,False
+EM-038,E-mail,"Mudaram meu e-mail cadastrado e não fui eu. Por favor, ajudem.",Segurança / Fraude,Atendimento,0.2663926638289825,True
+EM-039,E-mail,"Meu dinheiro ainda não voltou depois do cancelamento, quando vai cair?. Estou muito insatisfeito.",Financeiro,Financeiro,0.3113654752949309,False
+EM-040,E-mail,"Paguei um valor e na fatura veio outro, isso está errado",Financeiro,Financeiro,0.43016471033215486,False
+EM-041,E-mail,Tento entrar na conta e dá erro mesmo com a senha certa. Já é a segunda vez.,Produto / Tecnologia,Produto / Tecnologia,0.38357829184171716,False
+EM-042,E-mail,O criador do curso trocou as regras de envio sem comunicar os compradores. Já é a segunda vez.,Operações / Produtores,Operações / Produtores,0.27760923622711065,True
+EM-043,E-mail,"Paguei um valor e na fatura veio outro, isso está errado. Por favor, ajudem.",Financeiro,Financeiro,0.3449631834500754,False
+EM-044,E-mail,"O conteúdo que comprei não está mais disponível. Por favor, ajudem.",Operações / Produtores,Operações / Produtores,0.5084000537106377,False
+EM-045,E-mail,O conteúdo que comprei não está mais disponível,Operações / Produtores,Operações / Produtores,0.6065138893042215,False
+TK-001,Planilha de tickets,Poderiam colocar tema escuro e opção de assistir sem internet,Produto / Tecnologia,Produto / Tecnologia,0.30694065585231106,False
+TK-002,Planilha de tickets,"Paguei e o vendedor sumiu, não recebi o material nem resposta",Operações / Produtores,Operações / Produtores,0.2391767336949086,True
+TK-003,Planilha de tickets,"Paguei e o vendedor sumiu, não recebi o material nem resposta. Aguardo retorno.",Operações / Produtores,Operações / Produtores,0.23617115410940348,True
+TK-004,Planilha de tickets,O criador do curso trocou as regras de envio sem comunicar os compradores. Aguardo retorno.,Operações / Produtores,Operações / Produtores,0.2638121616927364,True
+TK-005,Planilha de tickets,"Preciso da nota fiscal para declarar, não recebi por e-mail. Estou muito insatisfeito.",Financeiro,Financeiro,0.3682494003908514,False
+TK-006,Planilha de tickets,O produtor ignora meus pedidos sobre o produto. Isso é inaceitável.,Operações / Produtores,Operações / Produtores,0.44765114125934424,False
+TK-007,Planilha de tickets,"Tem uma compra na minha conta que não reconheço. Por favor, ajudem.",Segurança / Fraude,Segurança / Fraude,0.676746008184986,False
+TK-008,Planilha de tickets,"Paguei um valor e na fatura veio outro, isso está errado. Já é a segunda vez.",Financeiro,Financeiro,0.3586336499545539,False
+TK-009,Planilha de tickets,"Pedi para me ligarem e nunca ligaram. Por favor, ajudem.",Atendimento,Atendimento,0.4707308707014853,False
+TK-010,Planilha de tickets,Tem uma compra na minha conta que não reconheço. Isso é inaceitável.,Segurança / Fraude,Segurança / Fraude,0.6963612386711623,False
+TK-011,Planilha de tickets,Minha encomenda está atrasada e o rastreio parou no mesmo lugar. Aguardo retorno.,Operações / Produtores,Financeiro,0.29221746030622997,True
+TK-012,Planilha de tickets,O conteúdo que comprei não está mais disponível. Estou muito insatisfeito.,Operações / Produtores,Operações / Produtores,0.5154484940750725,False
+TK-013,Planilha de tickets,"Ninguém do suporte me respondeu até agora, já faz dias. Aguardo retorno.",Atendimento,Atendimento,0.42407662839115623,False
+TK-014,Planilha de tickets,Minha encomenda está atrasada e o rastreio parou no mesmo lugar. Já é a segunda vez.,Operações / Produtores,Operações / Produtores,0.25295811590903244,True
+TK-015,Planilha de tickets,"Paguei um valor e na fatura veio outro, isso está errado. Aguardo retorno.",Financeiro,Financeiro,0.41406545208156054,False
+TK-016,Planilha de tickets,Poderiam colocar tema escuro e opção de assistir sem internet,Produto / Tecnologia,Produto / Tecnologia,0.30694065585231106,False
+TK-017,Planilha de tickets,Estão me cobrando uma assinatura que não assinei,Segurança / Fraude,Segurança / Fraude,0.5060686597361288,False
+TK-018,Planilha de tickets,O conteúdo que comprei não está mais disponível. Isso é inaceitável.,Operações / Produtores,Operações / Produtores,0.5706728281593353,False
+TK-019,Planilha de tickets,"O anúncio parece golpe, o produto prometido não existe. Por favor, ajudem.",Segurança / Fraude,Segurança / Fraude,0.3778122173478232,False
+TK-020,Planilha de tickets,Tento entrar na conta e dá erro mesmo com a senha certa. Isso é inaceitável.,Produto / Tecnologia,Produto / Tecnologia,0.40646023650413693,False
+TK-021,Planilha de tickets,O app trava toda hora quando abro as aulas. Estou muito insatisfeito.,Produto / Tecnologia,Produto / Tecnologia,0.419873984942581,False
+TK-022,Planilha de tickets,O criador do curso trocou as regras de envio sem comunicar os compradores. Estou muito insatisfeito.,Operações / Produtores,Operações / Produtores,0.2491260959750031,True
+TK-023,Planilha de tickets,Minha encomenda está atrasada e o rastreio parou no mesmo lugar. Já é a segunda vez.,Operações / Produtores,Operações / Produtores,0.25295811590903244,True
+TK-024,Planilha de tickets,"Minha encomenda está atrasada e o rastreio parou no mesmo lugar. Por favor, ajudem.",Operações / Produtores,Financeiro,0.23932645424577312,True
+TK-025,Planilha de tickets,Minha encomenda está atrasada e o rastreio parou no mesmo lugar. Estou muito insatisfeito.,Operações / Produtores,Financeiro,0.26778219229150346,True
+TK-026,Planilha de tickets,"Veio cobrança repetida no meu cartão, preciso do valor de volta. Aguardo retorno.",Financeiro,Financeiro,0.5995712763941552,False
+TK-027,Planilha de tickets,O app trava toda hora quando abro as aulas. Isso é inaceitável.,Produto / Tecnologia,Produto / Tecnologia,0.46695373225843767,False
+TK-028,Planilha de tickets,O app trava toda hora quando abro as aulas,Produto / Tecnologia,Produto / Tecnologia,0.5205695852964656,False
+TK-029,Planilha de tickets,Poderiam colocar tema escuro e opção de assistir sem internet. Estou muito insatisfeito.,Produto / Tecnologia,Produto / Tecnologia,0.24990900958584977,True
+TK-030,Planilha de tickets,"Veio cobrança repetida no meu cartão, preciso do valor de volta",Financeiro,Financeiro,0.6297481793070979,False
+TK-031,Planilha de tickets,"Pedi o estorno e a plataforma não devolveu o pagamento. Por favor, ajudem.",Financeiro,Atendimento,0.24886595584724105,True
+TK-032,Planilha de tickets,"Estão me cobrando uma assinatura que não assinei. Por favor, ajudem.",Segurança / Fraude,Segurança / Fraude,0.4423222933778243,False
+TK-033,Planilha de tickets,O app trava toda hora quando abro as aulas,Produto / Tecnologia,Produto / Tecnologia,0.5205695852964656,False
+TK-034,Planilha de tickets,Ao pagar com pix a página dá erro e a compra não finaliza. Estou muito insatisfeito.,Produto / Tecnologia,Produto / Tecnologia,0.45902598793649996,False
+TK-035,Planilha de tickets,"O criador do curso trocou as regras de envio sem comunicar os compradores. Por favor, ajudem.",Operações / Produtores,Atendimento,0.28185181792376923,True
+TK-036,Planilha de tickets,"Meu dinheiro ainda não voltou depois do cancelamento, quando vai cair?. Aguardo retorno.",Financeiro,Financeiro,0.3345760697688095,False
+TK-037,Planilha de tickets,"Ninguém do suporte me respondeu até agora, já faz dias. Estou muito insatisfeito.",Atendimento,Atendimento,0.4134920203077071,False
+TK-038,Planilha de tickets,Minha encomenda está atrasada e o rastreio parou no mesmo lugar. Aguardo retorno.,Operações / Produtores,Financeiro,0.29221746030622997,True
+TK-039,Planilha de tickets,"Paguei e o vendedor sumiu, não recebi o material nem resposta. Já é a segunda vez.",Operações / Produtores,Operações / Produtores,0.24149407413248242,True
+TK-040,Planilha de tickets,Poderiam colocar tema escuro e opção de assistir sem internet,Produto / Tecnologia,Produto / Tecnologia,0.30694065585231106,False
+TK-041,Planilha de tickets,"O suporte é lento e responde sempre a mesma coisa. Por favor, ajudem.",Atendimento,Atendimento,0.36445980268315553,False
+TK-042,Planilha de tickets,Tento entrar na conta e dá erro mesmo com a senha certa. Já é a segunda vez.,Produto / Tecnologia,Produto / Tecnologia,0.38357829184171716,False
+TK-043,Planilha de tickets,"Só recebo respostas de robô, quero falar com uma pessoa. Isso é inaceitável.",Atendimento,Atendimento,0.36370409319158437,False
+TK-044,Planilha de tickets,O criador do curso trocou as regras de envio sem comunicar os compradores. Isso é inaceitável.,Operações / Produtores,Operações / Produtores,0.28525693047902184,True
+TK-045,Planilha de tickets,Poderiam colocar tema escuro e opção de assistir sem internet. Já é a segunda vez.,Produto / Tecnologia,Produto / Tecnologia,0.25343299077828907,True
+TK-046,Planilha de tickets,"Veio cobrança repetida no meu cartão, preciso do valor de volta. Já é a segunda vez.",Financeiro,Financeiro,0.541110222415963,False
+TK-047,Planilha de tickets,"Ninguém do suporte me respondeu até agora, já faz dias. Já é a segunda vez.",Atendimento,Atendimento,0.4155488436619607,False
+TK-048,Planilha de tickets,"Ninguém do suporte me respondeu até agora, já faz dias",Atendimento,Atendimento,0.46893851371154327,False
+TK-049,Planilha de tickets,"O conteúdo que comprei não está mais disponível. Por favor, ajudem.",Operações / Produtores,Operações / Produtores,0.5084000537106377,False
+TK-050,Planilha de tickets,"Pedi o estorno e a plataforma não devolveu o pagamento. Por favor, ajudem.",Financeiro,Atendimento,0.24886595584724105,True
+TK-051,Planilha de tickets,O app trava toda hora quando abro as aulas. Aguardo retorno.,Produto / Tecnologia,Produto / Tecnologia,0.5020306045564215,False
+TK-052,Planilha de tickets,"Ao pagar com pix a página dá erro e a compra não finaliza. Por favor, ajudem.",Produto / Tecnologia,Produto / Tecnologia,0.4536073347686914,False
+TK-053,Planilha de tickets,"Veio cobrança repetida no meu cartão, preciso do valor de volta. Aguardo retorno.",Financeiro,Financeiro,0.5995712763941552,False
+TK-054,Planilha de tickets,"Paguei e o vendedor sumiu, não recebi o material nem resposta. Já é a segunda vez.",Operações / Produtores,Operações / Produtores,0.24149407413248242,True
+TK-055,Planilha de tickets,"As aulas em vídeo não carregam direito. Por favor, ajudem.",Produto / Tecnologia,Produto / Tecnologia,0.29692103269742215,True
